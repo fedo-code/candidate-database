@@ -1,0 +1,15 @@
+USE CANDIDATE;
+
+DROP TABLE IF EXISTS PERSONS;
+
+CREATE TABLE PERSONS (
+    serial_no INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    contact_number VARCHAR(15),
+    address VARCHAR(255)
+);
+
+INSERT INTO PERSONS (name, contact_number, address)
+VALUES ('Polash', '7002196784', 'Assam');
+
+SELECT * FROM PERSONS;
